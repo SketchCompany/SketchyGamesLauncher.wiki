@@ -7,7 +7,7 @@ The Sketchy Games Launcher is the perfect access point to all games and software
 This wiki was created to document the features and functions of the Sketchy Games Launcher. Soon there will be another wiki, which documents the use of our indie games publishing platform 'Sketchy Games'. There you will find how to publish your game, what the rules and restricts are and tips for how to maximize success with your game.
 
 ## Website development
-Visit our website on https://sketch-company.de and profit from our other services like the development of a website for your game or other needs.
+Visit our website on https://sketch-company.de and profit from our web development service. We create websites for you and for every need, like for publishing and marketing your game, a documentation website for your website or a website for you startup or company.
 
 ## Other links
 - Website: https://sketch-company.de
